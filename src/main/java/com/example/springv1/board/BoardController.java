@@ -6,7 +6,9 @@ import org.springframework.stereotype.Controller; // 컴포넌트 스캔
 import org.springframework.web.bind.annotation.*; // URL 매핑
 
 import jakarta.servlet.http.HttpServletRequest;
+import lombok.RequiredArgsConstructor;
 
+@RequiredArgsConstructor
 @Controller
 public class BoardController {
 
